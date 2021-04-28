@@ -18,3 +18,13 @@ locationtech/
 ├─ locationtech-spatial4j-committers (private team, access to spatial4j)
 ├─ locationtech-spatial4j-committers (private team, access to spatial4j)
 ```
+
+### Github Permissions mapping
+
+Information on Github permissions is available in the [documentation for organizations](https://docs.github.com/en/github/setting-up-and-managing-organizations-and-teams/repository-permission-levels-for-an-organization).
+
+| Eclipse Group | Github Permission |
+|---|---|
+| Contributor | triage |
+| Committer | push |
+| Project Leads | maintain |
