@@ -16,3 +16,13 @@ Eclipse Foundation/ (group)
 ├─ webdev/ (group)
 │  ├─ eclipsefdn-api-common (project)
 ``` 
+
+### Gitlab Permissions mapping
+
+More information on Gitlab permissions can be found in the [API documentation](https://docs.gitlab.com/ee/user/permissions.html).
+
+| Eclipse Group | Gitlab Permission |
+|---|---|
+| Contributor | Reporter |
+| Committer | Developer |
+| Project Leads | Maintainer |
